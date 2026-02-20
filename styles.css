@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: red;
+  flex-direction: column;
+  gap: 10px;
+}
+header {
+  width: 80vw;
+  height: 7vh;
+  background-color: black;
+  align-items: flex-end;
+  justify-content: center;
+  display: flex;
+  font-family: fantasy;
+}
+header img {
+  width: 5vw;
+  height: 7vh;
+  display: flex;
+}
+header nav {
+  width: 100%;
+  height: 40%;
+  background-color: white;
+  color: black;
+}
+main {
+  width: 80vw;
+  height: 80vh;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+nav {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+section {
+  width: 50%;
+  height: 70%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: fantasy;
+}
+
+#divsection {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: red;
+  flex-direction: column;
+}
+
+#primeiraArticle {
+  width: 100%;
+  height: 30%;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  color: white;
+  justify-content: center;
+  font-family: fantasy;
+}
+
+#segundoArticle {
+  width: 100%;
+  height: 50%;
+  background-color: black;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+#segundoArticle img {
+  width: 100%;
+  height: 50%;
+  justify-content: center;
+  align-items: center;
+}
+main aside {
+  width: 40%;
+  height: 70%;
+  background-color: white;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+main aside img {
+  width: 90%;
+  height: 90%;
+}
+footer {
+  width: 80vw;
+  height: 8vh;
+  display: flex;
+  background-color: white;
+}
